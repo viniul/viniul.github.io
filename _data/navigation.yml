@@ -4,11 +4,8 @@ main:
     url: /publications/
 
   #- title: "Talks"
-  #  url: /talks/    
+  #  url: /talks/
 
-  - title: "Thesis Supervision"
-    url: /teaching/    
-    
   #- title: "Portfolio"
   #  url: /portfolio/
         
